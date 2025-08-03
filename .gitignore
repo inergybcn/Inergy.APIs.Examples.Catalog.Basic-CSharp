@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.sln.ide
+*.sln.iml
+*.sln.suo
+*.sln.vspscc
+*.sln.vssscc
+.env
+.vs
